@@ -1,0 +1,52 @@
+structure Y64.SymmetricScheme {V : Type} [Fintype V] {d : ℕ} (c : V → V → Fin (d + 1))
+  (P : Fin (d + 1) → Fin (d + 1) → Fin (d + 1) → ℕ) : Prop
+number of parameters: 5
+fields:
+  Y64.SymmetricScheme.partition : ∀ (x y : V), ∃! i, c x y = i
+  Y64.SymmetricScheme.nonempty : ∀ (i : Fin (d + 1)), ∃ x y, c x y = i
+  Y64.SymmetricScheme.diagonal : ∀ (x y : V), c x y = 0 ↔ x = y
+  Y64.SymmetricScheme.symmetric : ∀ (x y : V), c x y = c y x
+  Y64.SymmetricScheme.intersection : ∀ (i j h : Fin (d + 1)) (x y : V), c x y = h → count c i j x y = P i j h
+constructor:
+  Y64.SymmetricScheme.mk {V : Type} [Fintype V] {d : ℕ} {c : V → V → Fin (d + 1)}
+    {P : Fin (d + 1) → Fin (d + 1) → Fin (d + 1) → ℕ} (partition : ∀ (x y : V), ∃! i, c x y = i)
+    (nonempty : ∀ (i : Fin (d + 1)), ∃ x y, c x y = i) (diagonal : ∀ (x y : V), c x y = 0 ↔ x = y)
+    (symmetric : ∀ (x y : V), c x y = c y x)
+    (intersection : ∀ (i j h : Fin (d + 1)) (x y : V), c x y = h → count c i j x y = P i j h) : SymmetricScheme c P
+def Y64.count : {V : Type} → [Fintype V] → {d : ℕ} → (V → V → Fin (d + 1)) → Fin (d + 1) → Fin (d + 1) → V → V → ℕ :=
+fun {V} [Fintype V] {d} c i j x y => {z | c x z = i ∧ c z y = j}.card
+def Y64.Isomorphic : {V V' : Type} → {d : ℕ} → (V → V → Fin (d + 1)) → (V' → V' → Fin (d + 1)) → Prop :=
+fun {V V'} {d} c c' => ∃ e, ∀ (x y : V), c' (e x) (e y) = c x y
+theorem Y64.nonunique : ∃ c c', SymmetricScheme c table ∧ SymmetricScheme c' table ∧ ¬Isomorphic c c' :=
+Exists.intro (numbered first)
+  (Exists.intro (numbered second)
+    ⟨numbered_scheme first_scheme, ⟨numbered_scheme second_scheme, numbered_nonisomorphic⟩⟩)
+'Y64.paper_entries' does not depend on any axioms
+'Y64.Certificate.validA' depends on axioms: [propext, Quot.sound]
+'Y64.Certificate.validB' depends on axioms: [propext, Quot.sound]
+'Y64.Certificate.predicted_distance' depends on axioms: [propext, Quot.sound]
+'Y64.weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.hamming_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.hamming_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.word_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.Origin.conjugates' depends on axioms: [propext]
+'Y64.Origin.coordinates' depends on axioms: [propext]
+'Y64.Origin.permutes' does not depend on any axioms
+'Y64.Origin.word_formula' depends on axioms: [propext]
+'Y64.Origin.fixed_zero' depends on axioms: [propext, Quot.sound]
+'Y64.Origin.polar_index' depends on axioms: [propext]
+'Y64.Origin.dot_exact' depends on axioms: [propext]
+'Y64.Origin.distance_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.K_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.product_values' depends on axioms: [propext]
+'Y64.intersections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.first_scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.second_scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.partner_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.Transport.common_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.Certificate.first_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.witness' depends on axioms: [propext, Quot.sound]
+'Y64.nonisomorphic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.nonunique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.no_relabeling' depends on axioms: [propext, Classical.choice, Quot.sound]

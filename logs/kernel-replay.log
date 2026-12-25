@@ -1,0 +1,6 @@
+Local logical constants: 453
+Selected constants including dependencies: 5988
+Axiom declarations: [Quot.sound, Classical.choice, propext]
+Source modules contributing to replay: 234
+Every selected name, type and available body agrees after replay.
+PASS: Lean kernel replay from an empty environment at trust level 0.

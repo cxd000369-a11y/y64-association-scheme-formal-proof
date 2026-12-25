@@ -1,0 +1,11 @@
+Generated recursion helper _private.Y64.Signs.0.Y64.bits._unsafe_rec has a total counterpart _private.Y64.Signs.0.Y64.bits
+Generated recursion helper _private.Y64.Reflection.0.Y64.Certificate.scan._unsafe_rec has a total counterpart _private.Y64.Reflection.0.Y64.Certificate.scan
+Imported modules including Audit: 2532
+Y64 modules: 13
+Y64 compiler helpers excluded from replay: 2
+References from Y64 logical declarations to those helpers: 0
+Y64 local axiom declarations: 0
+Y64 replay units: 444
+Full replay units with one quotient declaration: 197477
+Quotient names: [Quot.ind, Quot.lift, Quot, Quot.mk]
+Expected Lean4Lean count: 197480

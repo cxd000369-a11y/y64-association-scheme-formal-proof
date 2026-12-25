@@ -1,0 +1,15 @@
+mark 32
+words, original coordinates, uint64 little-endian, SHA-256 664da0316404e7880e8877d3f9998ca3507f144f2b9736f465b669188e133732
+labels, row-major uint8, SHA-256 fb5d08e6b0ce23071779ded7b9b6b37a9dc95e31c325aa1d9c4149e226914dd3
+ordered pairs by label [1024, 380928, 634880, 31744]
+intersection counts checked 16777216
+distinct polar forms per difference, histogram {1: 31}
+rectangle labels [[1, 2, 1, 1], [2, 1, 2, 2]] parities [1, 1]
+mark 1
+words, original coordinates, uint64 little-endian, SHA-256 e3aa5c1b228bdf665e8e3deb4332bd9a0b5581aa8a6ae06ce86eb8292c2b4a89
+labels, row-major uint8, SHA-256 29abe8d3b09435589840b7ce70c66a7057f9480b9ffb7e3b7ae18bf29ce19294
+ordered pairs by label [1024, 380928, 634880, 31744]
+intersection counts checked 16777216
+distinct polar forms per difference, histogram {8: 15, 16: 16}
+rectangle labels [[2, 2, 2, 2], [2, 2, 2, 1]] parities [0, 1]
+PASS: both finite witnesses, all 33,554,432 ordered intersection counts.

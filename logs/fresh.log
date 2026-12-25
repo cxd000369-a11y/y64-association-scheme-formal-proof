@@ -1,0 +1,269 @@
+structure Y64.SymmetricScheme {V : Type} [Fintype V] {d : ℕ} (c : V → V → Fin (d + 1))
+  (P : Fin (d + 1) → Fin (d + 1) → Fin (d + 1) → ℕ) : Prop
+number of parameters: 5
+fields:
+  Y64.SymmetricScheme.partition : ∀ (x y : V), ∃! i, c x y = i
+  Y64.SymmetricScheme.nonempty : ∀ (i : Fin (d + 1)), ∃ x y, c x y = i
+  Y64.SymmetricScheme.diagonal : ∀ (x y : V), c x y = 0 ↔ x = y
+  Y64.SymmetricScheme.symmetric : ∀ (x y : V), c x y = c y x
+  Y64.SymmetricScheme.intersection : ∀ (i j h : Fin (d + 1)) (x y : V), c x y = h → count c i j x y = P i j h
+constructor:
+  Y64.SymmetricScheme.mk {V : Type} [Fintype V] {d : ℕ} {c : V → V → Fin (d + 1)}
+    {P : Fin (d + 1) → Fin (d + 1) → Fin (d + 1) → ℕ} (partition : ∀ (x y : V), ∃! i, c x y = i)
+    (nonempty : ∀ (i : Fin (d + 1)), ∃ x y, c x y = i) (diagonal : ∀ (x y : V), c x y = 0 ↔ x = y)
+    (symmetric : ∀ (x y : V), c x y = c y x)
+    (intersection : ∀ (i j h : Fin (d + 1)) (x y : V), c x y = h → count c i j x y = P i j h) : SymmetricScheme c P
+def Y64.count : {V : Type} → [Fintype V] → {d : ℕ} → (V → V → Fin (d + 1)) → Fin (d + 1) → Fin (d + 1) → V → V → ℕ :=
+fun {V} [Fintype V] {d} c i j x y => {z | c x z = i ∧ c z y = j}.card
+def Y64.Isomorphic : {V V' : Type} → {d : ℕ} → (V → V → Fin (d + 1)) → (V' → V' → Fin (d + 1)) → Prop :=
+fun {V V'} {d} c c' => ∃ e, ∀ (x y : V), c' (e x) (e y) = c x y
+theorem Y64.nonunique : ∃ c c', SymmetricScheme c table ∧ SymmetricScheme c' table ∧ ¬Isomorphic c c' :=
+Exists.intro (numbered first)
+  (Exists.intro (numbered second)
+    ⟨numbered_scheme first_scheme, ⟨numbered_scheme second_scheme, numbered_nonisomorphic⟩⟩)
+'Y64.paper_entries' does not depend on any axioms
+'Y64.Certificate.validA' depends on axioms: [propext, Quot.sound]
+'Y64.Certificate.validB' depends on axioms: [propext, Quot.sound]
+'Y64.Certificate.predicted_distance' depends on axioms: [propext, Quot.sound]
+'Y64.weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.hamming_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.hamming_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.word_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.Origin.conjugates' depends on axioms: [propext]
+'Y64.Origin.coordinates' depends on axioms: [propext]
+'Y64.Origin.permutes' does not depend on any axioms
+'Y64.Origin.word_formula' depends on axioms: [propext]
+'Y64.Origin.fixed_zero' depends on axioms: [propext, Quot.sound]
+'Y64.Origin.polar_index' depends on axioms: [propext]
+'Y64.Origin.dot_exact' depends on axioms: [propext]
+'Y64.Origin.distance_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.K_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.product_values' depends on axioms: [propext]
+'Y64.intersections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.first_scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.second_scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.partner_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.Transport.common_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.Certificate.first_rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.witness' depends on axioms: [propext, Quot.sound]
+'Y64.nonisomorphic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.nonunique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y64.no_relabeling' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying Audit with its transitive imports
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanceRErase._proof_3: lean4lean took 1025
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanced_doubleL._proof_1_3: lean4lean took 3326
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanced_doubleL._proof_1_2: lean4lean took 1655
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanced_doubleL._proof_1_1: lean4lean took 3506
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanced_singleL._proof_1_1: lean4lean took 2125
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanced_singleL._proof_1_2: lean4lean took 2097
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balance!_eq_balanceₘ._proof_1_6: lean4lean took 1182
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balance!_eq_balanceₘ._proof_1_12: lean4lean took 1469
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balance!_eq_balanceₘ._proof_1_31: lean4lean took 1054
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balance!_eq_balanceₘ._proof_1_18: lean4lean took 1360
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balance!_eq_balanceₘ._proof_1_25: lean4lean took 1709
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balance!_eq_balanceₘ._proof_1_38: lean4lean took 1050
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balance!_eq_balanceₘ._proof_1_40: lean4lean took 1787
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balance!_eq_balanceₘ._proof_1_33: lean4lean took 1381
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balance!_eq_balanceₘ._proof_1_23: lean4lean took 1173
+Audit:thmDecl Std.DTreeMap.Internal.Impl.balance!_eq_balanceₘ: lean4lean took 2268
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanced_doubleR._proof_1_2: lean4lean took 5311
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanced_doubleR._proof_1_3: lean4lean took 6062
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanced_doubleR._proof_1_1: lean4lean took 3330
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanced_singleR._proof_1_2: lean4lean took 2851
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanced_singleR._proof_1_1: lean4lean took 3238
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanceLErase._proof_12: lean4lean took 1347
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanceR!_eq_balance!._proof_1_5: lean4lean took 1528
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanceR!_eq_balance!._proof_1_6: lean4lean took 1537
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanceLErase._proof_9: lean4lean took 1521
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanceR!_eq_balance!._proof_1_4: lean4lean took 1184
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.BalancedAtRoot.erase_left._proof_1_1: lean4lean took 3248
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanceL!_eq_balance!._proof_1_6: lean4lean took 1315
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanceL!_eq_balance!._proof_1_4: lean4lean took 1324
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanceL!_eq_balance!._proof_1_5: lean4lean took 1444
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.BalancedAtRoot.adjust_left._proof_1_1: lean4lean took 3768
+Audit:thmDecl Std.DTreeMap.Internal.Impl.balance_eq_balance!: lean4lean took 1235
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Operations.0.Std.DTreeMap.Internal.Impl.Const.alter._proof_25: lean4lean took 1060
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Operations.0.Std.DTreeMap.Internal.Impl.Const.alter._proof_33: lean4lean took 1131
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Operations.0.Std.DTreeMap.Internal.Impl.erase._proof_27: lean4lean took 1064
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Operations.0.Std.DTreeMap.Internal.Impl.erase._proof_22: lean4lean took 1608
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Operations.0.Std.DTreeMap.Internal.Impl.erase._proof_11: lean4lean took 1639
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Operations.0.Std.DTreeMap.Internal.Impl.link._proof_29: lean4lean took 2489
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Operations.0.Std.DTreeMap.Internal.Impl.link._proof_19: lean4lean took 3367
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Operations.0.Std.DTreeMap.Internal.Impl.insertMax._proof_5: lean4lean took 1052
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanceL._proof_9: lean4lean took 2589
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanceR._proof_6: lean4lean took 1531
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanceR._proof_3: lean4lean took 1387
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.BalanceLPrecond.erase._proof_1_1: lean4lean took 1091
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Operations.0.Std.DTreeMap.Internal.Impl.insertMin._proof_10: lean4lean took 1024
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanceL._proof_15: lean4lean took 1029
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Balancing.0.Std.DTreeMap.Internal.Impl.balanceL._proof_12: lean4lean took 1040
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Operations.0.Std.DTreeMap.Internal.Impl.link2._proof_24: lean4lean took 1150
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Operations.0.Std.DTreeMap.Internal.Impl.link2._proof_40: lean4lean took 1326
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Operations.0.Std.DTreeMap.Internal.Impl.insert._proof_11: lean4lean took 1812
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Operations.0.Std.DTreeMap.Internal.Impl.insert._proof_22: lean4lean took 1653
+Audit:thmDecl _private.Init.Data.Array.BinSearch.0.Array.binSearchAux._unary._proof_10: lean4lean took 1094
+Audit:thmDecl _private.Init.Data.Nat.Bitwise.Lemmas.0.Nat.two_pow_succ_sub_succ_div_two._proof_1_1: lean4lean took 1400
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.EqCnstrProof.noConfusion: lean4lean took 1742
+Audit:thmDecl _private.Init.Data.List.ToArray.0.List.insertIdx_toArray._proof_1_5: lean4lean took 1353
+Audit:thmDecl _private.Init.Data.List.ToArray.0.List.insertIdx_toArray._proof_1_8: lean4lean took 3074
+Audit:thmDecl _private.Init.Data.Array.QSort.Basic.0.Array.qsort._proof_15: lean4lean took 1311
+Audit:thmDecl _private.Init.Data.Array.QSort.Basic.0.Array.qsort.sort._unary._proof_8: lean4lean took 1487
+Audit:thmDecl _private.Init.Data.Array.Lemmas.0.Array.toList_extract._proof_1_1: lean4lean took 3358
+Audit:thmDecl _private.Lean.Data.RArray.0.Lean.RArray.ofFn.go._unary._proof_9: lean4lean took 1425
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Model.0.Std.DTreeMap.Internal.Impl.updateCell._proof_30: lean4lean took 2244
+Audit:thmDecl _private.Std.Data.DTreeMap.Internal.Model.0.Std.DTreeMap.Internal.Impl.updateCell._proof_59: lean4lean took 1639
+Audit:thmDecl Std.DTreeMap.Internal.Impl.link._unary.eq_def: lean4lean took 1311
+Audit:thmDecl Std.DTreeMap.Internal.Impl.toListModel_link._unary: lean4lean took 1044
+Audit:thmDecl Y64.dot_comm._proof_1_1: lean4lean took 4588
+Audit:thmDecl _private.Init.Data.Array.Lemmas.0.Array.getElem_ofFn_go._proof_1_7: lean4lean took 1065
+Audit:thmDecl _private.Init.Data.BitVec.Lemmas.0.BitVec.getMsbD_setWidth._proof_1_4: lean4lean took 1087
+Audit:thmDecl _private.Init.Data.BitVec.Lemmas.0.BitVec.getMsbD_extractLsb'._proof_1_1: lean4lean took 1358
+Audit:thmDecl Std.Time.Month.Ordinal.difference_eq: lean4lean took 2348
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_31: lean4lean took 4100
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_32: lean4lean took 3197
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_17: lean4lean took 3329
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_12: lean4lean took 5067
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_9: lean4lean took 5268
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_23: lean4lean took 6512
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_28: lean4lean took 2788
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_27: lean4lean took 2617
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_20: lean4lean took 2521
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_18: lean4lean took 2761
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_30: lean4lean took 2688
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_21: lean4lean took 2644
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_24: lean4lean took 2369
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_6: lean4lean took 2678
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_10: lean4lean took 2558
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_8: lean4lean took 3039
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_5: lean4lean took 4299
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_29: lean4lean took 3424
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_19: lean4lean took 4081
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_13: lean4lean took 4376
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_25: lean4lean took 3583
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_22: lean4lean took 2898
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_14: lean4lean took 2269
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_7: lean4lean took 2165
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_2: lean4lean took 2778
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_33: lean4lean took 2861
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_15: lean4lean took 2741
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_26: lean4lean took 2539
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_11: lean4lean took 4474
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_4: lean4lean took 4096
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_16: lean4lean took 4100
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_3: lean4lean took 4237
+Audit:thmDecl Y64.lin_add._proof_1_1: lean4lean took 3658
+Audit:thmDecl _private.Y64.Signs.0.Y64.byte_certificate._proof_1_1: lean4lean took 5649
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_31: lean4lean took 1413
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_6: lean4lean took 1859
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_19: lean4lean took 1859
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_10: lean4lean took 1861
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_22: lean4lean took 2136
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_16: lean4lean took 2125
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_5: lean4lean took 1549
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_2: lean4lean took 1314
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_13: lean4lean took 1636
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_21: lean4lean took 1666
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_8: lean4lean took 1814
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_9: lean4lean took 1351
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_7: lean4lean took 1583
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_3: lean4lean took 1820
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_33: lean4lean took 1050
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_27: lean4lean took 1177
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_26: lean4lean took 1424
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_20: lean4lean took 2315
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_29: lean4lean took 1529
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_14: lean4lean took 1095
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_25: lean4lean took 1210
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_32: lean4lean took 1261
+Audit:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_15: lean4lean took 1327
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.DvdCnstr.brecOn: lean4lean took 3488
+Audit:thmDecl Std.Tactic.BVDecide.BVExpr.bitblast.blastShiftLeft.go_decl_eq._unary: lean4lean took 1008
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.LeCnstrProof.noConfusion: lean4lean took 1496
+Audit:thmDecl _private.Init.Data.Vector.Extract.0.Vector.extract_push._proof_1: lean4lean took 1235
+Audit:thmDecl Nat.odd_sub._proof_1_1: lean4lean took 1311
+Audit:thmDecl _private.Init.Data.Dyadic.Basic.0.Dyadic.toRat_ofIntWithPrec_eq_mkRat._proof_1_2: lean4lean took 1078
+Audit:thmDecl _private.Init.Data.BitVec.Bitblast.0.BitVec.saddOverflow_eq._proof_1_8: lean4lean took 1163
+Audit:thmDecl _private.Init.Data.Dyadic.Basic.0.Dyadic.toRat_mul._proof_1_7: lean4lean took 2104
+Audit:thmDecl _private.Init.Data.Dyadic.Basic.0.Dyadic.toRat_add._proof_1_16: lean4lean took 1921
+Audit:thmDecl _private.Init.Data.Dyadic.Basic.0.Dyadic.toRat_add._proof_1_17: lean4lean took 1298
+Audit:thmDecl _private.Init.Data.Int.LemmasAux.0.Int.max_min_distrib_left._proof_1_1: lean4lean took 1271
+Audit:thmDecl _private.Init.Data.BitVec.Lemmas.0.BitVec.getMsbD_extractLsb._proof_1_3: lean4lean took 2355
+Audit:thmDecl Lean.Grind.Ring.OfSemiring.mul_helper: lean4lean took 1794
+Audit:thmDecl _private.Init.Data.Vector.Extract.0.Vector.push_extract_getElem._proof_1: lean4lean took 1007
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.push_extract_getElem._proof_1_1: lean4lean took 1020
+Audit:thmDecl _private.Init.Data.List.Nat.TakeDrop.0.List.take_add._proof_1_1: lean4lean took 1976
+Audit:thmDecl _private.Lean.Data.RArray.0.Lean.RArray.size_ofFn._proof_1_7: lean4lean took 1646
+Audit:thmDecl Std.Tactic.BVDecide.BVExpr.bitblast.goCache._mutual.eq_def: lean4lean took 3369
+Audit:thmDecl Std.Tactic.BVDecide.BVExpr.bitblast.goCache_decl_eq._mutual: lean4lean took 2109
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.extract_append._proof_1_1: lean4lean took 8537
+Audit:thmDecl Std.Tactic.BVDecide.BVExpr.bitblast.blastAdd.go_denote_eq._unary: lean4lean took 2288
+Audit:thmDecl Std.Tactic.BVDecide.BVExpr.Cache.Inv_insert: lean4lean took 3449
+Audit:thmDecl Std.Tactic.BVDecide.BVExpr.bitblast.goCache_Inv_of_Inv._mutual: lean4lean took 6110
+Audit:thmDecl Y64.product_values._proof_1_1: lean4lean took 1148
+Audit:thmDecl _private.Init.Data.Int.LemmasAux.0.Int.min_max_distrib_left._proof_1_1: lean4lean took 1215
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.extract_sub_one._proof_1_1: lean4lean took 1952
+Audit:thmDecl _private.Y64.Origin.0.Y64.Origin.base._proof_1_1: lean4lean took 23314
+Audit:thmDecl _private.Y64.Origin.0.Y64.Origin.base._proof_1_2: lean4lean took 30692
+Audit:thmDecl Y64.Origin.conjugates._proof_1_1: lean4lean took 4413
+Audit:thmDecl Y64.Origin.mul_bound._proof_1_1: lean4lean took 7153
+Audit:thmDecl _private.Init.Data.Vector.Extract.0.Vector.extract_extract._proof_1: lean4lean took 5221
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.extract_extract._proof_1_1: lean4lean took 3672
+Audit:thmDecl List.length_dropSlice._proof_1_3: lean4lean took 1014
+Audit:thmDecl List.length_dropSlice._proof_1_4: lean4lean took 5527
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.DvdCnstrProof.noConfusion: lean4lean took 1206
+Audit:thmDecl _private.Init.Data.Nat.Lemmas.0.Nat.sub_min_sub_left._proof_1_1: lean4lean took 1531
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.extract_reverse._proof_1_2: lean4lean took 3977
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.extract_reverse._proof_1_1: lean4lean took 1167
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.reverse_extract._proof_1_3: lean4lean took 1637
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.reverse_extract._proof_1_6: lean4lean took 1177
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.extract_eq_extract_left._proof_1_1: lean4lean took 1130
+Audit:thmDecl _private.Init.Data.Vector.Extract.0.Vector.extract_reverse._proof_1: lean4lean took 3983
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.EqCnstr.brecOn: lean4lean took 7330
+Audit:thmDecl Nat.Ico_image_const_sub_eq_Ico._proof_1_4: lean4lean took 1308
+Audit:thmDecl _private.Init.Data.Vector.Extract.0.Vector.extract_reverse._proof_1_1: lean4lean took 3992
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.EqCnstrProof.brecOn: lean4lean took 4528
+Audit:thmDecl _private.Init.Data.List.Sort.Lemmas.0.List.MergeSort.Internal.splitInTwo_cons_cons_zipIdx_snd._proof_1_2: lean4lean took 1180
+Audit:thmDecl _private.Init.Data.List.Sort.Lemmas.0.List.MergeSort.Internal.splitInTwo_cons_cons_zipIdx_snd._proof_1_3: lean4lean took 1362
+Audit:thmDecl _private.Init.Data.Nat.Lemmas.0.Nat.sub_max_sub_left._proof_1_1: lean4lean took 2271
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.EqCnstr.brecOn_5: lean4lean took 5930
+Audit:thmDecl Nat.odd_sub'._proof_1_1: lean4lean took 1224
+Audit:thmDecl _private.Init.Data.Vector.Extract.0.Vector.extract_append_extract._proof_1: lean4lean took 3204
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.extract_append_extract._proof_1_2: lean4lean took 1087
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.extract_append_extract._proof_1_3: lean4lean took 3824
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.extract_append_extract._proof_1_1: lean4lean took 3877
+Audit:thmDecl _private.Init.Data.Int.DivMod.Lemmas.0.Int.bmod_neg_iff._proof_1_4: lean4lean took 1093
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.extract_add_left._proof_1_2: lean4lean took 3615
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.EqCnstr.brecOn_3: lean4lean took 5470
+Audit:thmDecl nat_abs_sum_le._proof_1_2: lean4lean took 1038
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.LeCnstrProof.brecOn: lean4lean took 7489
+Audit:defnDecl _private.Aesop.RPINF.Basic.0.Aesop.pinfEqCore.match_1.splitter: lean4lean took 2987
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.LeCnstr.brecOn: lean4lean took 6091
+Audit:thmDecl _private.Init.Data.BitVec.Lemmas.0.BitVec.getMsbD_extractLsb._proof_1_1: lean4lean took 2755
+Audit:thmDecl _private.Init.Data.BitVec.Lemmas.0.BitVec.getMsbD_extractLsb._proof_1_2: lean4lean took 1159
+Audit:thmDecl _private.Init.Data.BitVec.Lemmas.0.BitVec.getMsbD_extractLsb._proof_1_4: lean4lean took 3650
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.EqCnstr.brecOn_7: lean4lean took 4692
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.DiseqCnstr.brecOn: lean4lean took 6490
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.EqCnstr.brecOn_8: lean4lean took 9009
+Audit:thmDecl Y64.Origin.dot_exact._proof_1_1: lean4lean took 7921
+Audit:thmDecl _private.Init.Data.Vector.Extract.0.Vector.extract_sub_one._proof_1: lean4lean took 1858
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.extract_append._proof_1_2: lean4lean took 1167
+Audit:thmDecl _private.Init.Data.Vector.Extract.0.Vector.extract_append._proof_1: lean4lean took 5929
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.extract_append._proof_1_4: lean4lean took 3213
+Audit:thmDecl _private.Init.Data.Array.Extract.0.Array.extract_append._proof_1_3: lean4lean took 1522
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.DiseqCnstrProof.brecOn: lean4lean took 5022
+Audit:thmDecl Finset.card_sdiff_eq_card_sdiff_iff._proof_1_1: lean4lean took 1282
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.CooperSplit.brecOn: lean4lean took 2836
+Audit:thmDecl _private.Init.Data.Vector.Extract.0.Vector.extract_add_left._proof_1: lean4lean took 1669
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.DvdCnstrProof.brecOn: lean4lean took 2917
+Audit:thmDecl _private.Init.Data.Int.DivMod.Lemmas.0.Int.add_one_tdiv._proof_1_1: lean4lean took 1244
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.EqCnstr.brecOn_1: lean4lean took 2726
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.EqCnstr.brecOn_2: lean4lean took 3373
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.EqCnstr.brecOn_9: lean4lean took 3001
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.CooperSplitProof.brecOn: lean4lean took 2385
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.EqCnstr.brecOn_6: lean4lean took 2537
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.CooperSplitPred.brecOn: lean4lean took 2402
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.EqCnstr.brecOn_4: lean4lean took 2544
+Audit:defnDecl Lean.Meta.Grind.Arith.Cutsat.UnsatProof.brecOn: lean4lean took 3087
+checked 197480 declarations
+PASS: requested Lean4Lean replay completed.

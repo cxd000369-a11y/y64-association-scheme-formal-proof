@@ -1,0 +1,3 @@
+PASS: 29 axiom reports, all within ['Classical.choice', 'Quot.sound', 'propext'].
+PASS: generator and independent enumeration.
+PASS: package build and consumer. All commands exited 0.

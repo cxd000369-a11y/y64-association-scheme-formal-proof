@@ -1,0 +1,535 @@
+Replaying the root module and each Y64 submodule from its imports
+replaying Y64.Rectangle
+adding defnDecl Y64.Certificate.delta
+adding thmDecl Y64.Certificate.quadFn._proof_1
+adding defnDecl Y64.Certificate.plus
+adding defnDecl Y64.Certificate.mono
+adding defnDecl Y64.Certificate.quadFn
+adding thmDecl Y64.Certificate.first_bit
+adding thmDecl Y64.Certificate.neg_formula
+adding thmDecl Y64.Certificate.instCommutativeBoolXor_y64
+adding thmDecl Y64.Certificate.delta_plus
+adding thmDecl _private.Y64.Rectangle.0.Y64.Certificate.product_rule._proof_1_1
+adding thmDecl _private.Y64.Rectangle.0.Y64.Certificate.product_rule
+adding thmDecl Y64.Certificate.delta_mono
+adding thmDecl Y64.Certificate.delta_const
+adding thmDecl Y64.Certificate.delta_dot._proof_1_1
+adding thmDecl Y64.Certificate.delta_dot
+adding thmDecl Y64.Certificate.delta_neg
+adding thmDecl Y64.rectangle._proof_1
+adding defnDecl Y64.rectangle
+adding thmDecl Y64.Certificate.first_rectangle
+adding thmDecl Y64.witness._proof_1_1
+adding thmDecl Y64.witness
+adding thmDecl Y64.rectangle_transport
+adding thmDecl Y64.no_reverse
+adding thmDecl Y64.Certificate.neg.eq_1
+adding thmDecl Y64.Certificate.plus.eq_1
+adding thmDecl Y64.rectangle.eq_1
+adding thmDecl Y64.Certificate.quadratic.eq_1
+adding thmDecl Y64.Certificate.quadFn.eq_1
+adding thmDecl Y64.Certificate.delta.eq_1
+adding thmDecl Y64.first.eq_1
+adding thmDecl Y64.nonisomorphic
+adding thmDecl Y64.Certificate.predicted.eq_1
+adding thmDecl Y64.Certificate.mono.eq_1
+replaying Y64.Origin
+adding defnDecl Y64.Origin.twice
+adding defnDecl Y64.Origin.piece
+adding defnDecl Y64.Origin.mul
+adding defnDecl Y64.Origin.sq
+adding defnDecl Y64.Origin.trace
+adding inductDecl [Y64.Origin.Mark]
+adding defnDecl Y64.Origin.Mark.casesOn
+adding defnDecl Y64.Origin.Mark.ctorIdx
+adding thmDecl Y64.Origin.instDecidableEqMark._proof_2
+adding defnDecl Y64.Origin.Mark.ofNat
+adding thmDecl Y64.Origin.Mark.ofNat_ctorIdx
+adding thmDecl Y64.Origin.instDecidableEqMark._proof_1
+adding defnDecl Y64.Origin.instDecidableEqMark
+adding defnDecl Y64.Origin.Mark.index.match_1
+adding defnDecl Y64.Origin.Mark.code
+adding thmDecl Y64.Origin.shortened._proof_1
+adding defnDecl Y64.Origin.shortened
+adding thmDecl Y64.Origin.fixed_zero
+adding thmDecl Y64.Origin.shortened_eq
+adding thmDecl Y64.Origin.distance_rule._proof_1_1
+adding thmDecl Y64.Origin.distance_rule
+adding defnDecl Y64.Origin.Mark.index
+adding defnDecl Y64.Origin.pos
+adding thmDecl _private.Y64.Origin.0.Y64.Origin.lookup._proof_1
+adding defnDecl _private.Y64.Origin.0.Y64.Origin.lookup
+adding defnDecl Y64.Origin.param
+adding defnDecl Y64.Origin.eBit
+adding defnDecl Y64.Origin.trBit
+adding defnDecl _private.Y64.Origin.0.Y64.Origin.fastQ
+adding thmDecl _private.Y64.Origin.0.Y64.Origin.base._proof_1_1
+adding thmDecl Y64.row_inner._simp_1_1
+adding thmDecl Y64.Transport.sigma._proof_1
+adding defnDecl Y64.Transport.sigma
+adding defnDecl Y64.Transport.psi
+adding thmDecl Y64.Transport.fibre_iff
+adding thmDecl Y64.Transport.fibre
+adding thmDecl Y64.Transport.image
+adding thmDecl Y64.partner
+adding thmDecl Y64.partner_unique._proof_1_2
+adding thmDecl _private.Y64.Matching.0.Y64.amp_prod
+adding thmDecl Y64.row_inner
+adding thmDecl Y64.partner_unique._proof_1_1
+adding thmDecl Y64.partner_unique
+adding thmDecl Y64.Transport.preserve_K
+adding thmDecl Y64.Transport.psi_inj
+adding thmDecl Y64.Transport.move
+adding defnDecl Y64.Transport.linearPart
+adding thmDecl Y64.Transport.linearPart.eq_1
+adding thmDecl Y64.Transport.origin_move
+adding thmDecl Y64.Transport.linear_add
+adding thmDecl Y64.Transport.directions
+adding thmDecl Y64.Transport.common_shift
+adding defnDecl Y64.Data.affine
+adding defnDecl Y64.Data.rows
+adding defnDecl Y64.Data.marked1
+adding defnDecl Y64.Data.characters
+adding defnDecl Y64.Data.marked32
+adding defnDecl Y64.Certificate.Raw.wt
+adding defnDecl Y64.Certificate.Raw.sl
+adding defnDecl Y64.Certificate.Raw.li
+adding defnDecl Y64.Certificate.Raw.dz
+adding defnDecl Y64.Certificate.Raw.b
+adding defnDecl _private.Y64.Reflection.0.Y64.Certificate.scan.match_1
+adding defnDecl _private.Y64.Reflection.0.Y64.Certificate.scan
+adding defnDecl _private.Y64.Reflection.0.Y64.Certificate.test
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_31
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_31: lean4lean took 1408
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_6
+Y64.Origin:thmDecl _private.Y64.Origin.0.Y64.Origin.base._proof_1_1: lean4lean took 21789
+adding thmDecl _private.Y64.Origin.0.Y64.Origin.base._proof_1_2
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_6: lean4lean took 1247
+adding defnDecl Y64.Certificate.Raw.r
+adding defnDecl Y64.Certificate.Raw.quad
+adding defnDecl Y64.Certificate.Raw.pred
+adding defnDecl Y64.Certificate.Raw.a
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_31
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_31: lean4lean took 3075
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_19
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_19: lean4lean took 1625
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_1
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_32
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_32: lean4lean took 7076
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_17
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_17: lean4lean took 7267
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_10
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_10: lean4lean took 2556
+adding thmDecl Y64.Certificate.Raw.dz_eq
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_12
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_12: lean4lean took 4096
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_9
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_9: lean4lean took 4100
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_23
+Y64.Origin:thmDecl _private.Y64.Origin.0.Y64.Origin.base._proof_1_2: lean4lean took 32544
+adding thmDecl _private.Y64.Origin.0.Y64.Origin.base
+adding defnDecl Y64.Origin.fibreOf
+adding defnDecl Y64.Origin.e2
+adding thmDecl Y64.Origin.conjugates._proof_1_1
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_23: lean4lean took 5683
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_28
+Y64.Origin:thmDecl Y64.Origin.conjugates._proof_1_1: lean4lean took 5738
+adding thmDecl Y64.Origin.conjugates
+adding defnDecl Y64.Origin.Q
+adding thmDecl Y64.Origin.mul_bound._proof_1_1
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_28: lean4lean took 7636
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_27
+Y64.Origin:thmDecl Y64.Origin.mul_bound._proof_1_1: lean4lean took 9565
+adding thmDecl Y64.Origin.mul_bound
+adding thmDecl _private.Y64.Origin.0.Y64.Origin.fastQ_eq
+adding thmDecl Y64.Origin.permutes._proof_1_1
+adding thmDecl Y64.Origin.permutes._proof_1_2
+adding thmDecl Y64.Origin.permutes
+adding thmDecl Y64.Origin.polar_index._proof_1_1
+adding thmDecl Y64.Origin.polar_index
+adding defnDecl Y64.Origin.Mark.ctorElimType
+adding defnDecl Y64.Origin.Mark.ctorElim
+adding defnDecl Y64.Origin.Mark._sizeOf_1
+adding defnDecl Y64.Origin.Mark._sizeOf_inst
+adding thmDecl Y64.Origin.Mark.low.sizeOf_spec
+adding defnDecl Y64.Origin.Mark.noConfusionType
+adding thmDecl Y64.Origin.Q.eq_1
+adding thmDecl Y64.Origin.inversePos._proof_1
+adding thmDecl Y64.Origin.inversePos._proof_2
+adding defnDecl Y64.Origin.inversePos
+adding thmDecl Y64.Origin.coordinates._proof_1_1
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_27: lean4lean took 5868
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_20
+Y64.Origin:thmDecl Y64.Origin.coordinates._proof_1_1: lean4lean took 1718
+adding defnDecl Y64.Origin.Mark.recOn
+adding thmDecl Y64.Origin.coordinates._proof_1_2
+Y64.Origin:thmDecl Y64.Origin.coordinates._proof_1_2: lean4lean took 1693
+adding defnDecl Y64.Origin.binaryDot
+adding thmDecl Y64.Origin.dot_exact._proof_1_1
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_20: lean4lean took 7664
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_18
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_18: lean4lean took 8881
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_30
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_30: lean4lean took 5840
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_21
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_21: lean4lean took 5686
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_24
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_24: lean4lean took 5828
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_6
+Y64.Origin:thmDecl Y64.Origin.dot_exact._proof_1_1: lean4lean took 36623
+adding thmDecl Y64.Origin.dot_exact
+adding defnDecl Y64.Origin.Mark.toCtorIdx
+adding defnDecl Y64.Origin.Mark.high.elim
+adding defnDecl Y64.Origin.Mark.noConfusion
+adding defnDecl Y64.Origin.Mark.low.elim
+adding thmDecl _private.Y64.Origin.0.Y64.Origin.fastQ.eq_1
+adding thmDecl Y64.Origin.coordinates
+adding thmDecl Y64.Origin.Mark.high.sizeOf_spec
+adding thmDecl Y64.Origin.word_formula
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_6: lean4lean took 6804
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_10
+replaying Y64.Matching
+replaying Y64.Data
+replaying Y64.Reflection
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_10: lean4lean took 5210
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_8
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_8: lean4lean took 7888
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.advance
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_5
+adding thmDecl Y64.second_scheme
+adding thmDecl Y64.first_scheme
+adding thmDecl Y64.no_relabeling
+adding defnDecl Y64.Vertex
+adding defnDecl Y64.decode
+adding defnDecl Y64.numbered
+adding thmDecl Y64.witnesses
+adding thmDecl Y64.numbered_nonisomorphic
+adding thmDecl Y64.numbered.eq_1
+adding thmDecl Y64.numbered_scheme
+adding thmDecl Y64.nonunique
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_5: lean4lean took 5809
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_29
+adding defnDecl Y64.amp
+adding thmDecl _private.Y64.Harmonic.0.Y64.chi_total
+adding thmDecl _private.Y64.Harmonic.0.Y64.gate_total
+adding thmDecl Y64.parseval._simp_1_1
+adding defnDecl Y64.walsh
+adding thmDecl Y64.walsh.eq_1
+adding thmDecl Y64.amp.eq_1
+adding thmDecl Y64.recover._simp_1_2
+adding thmDecl Y64.recover
+adding defnDecl Y64.K
+adding thmDecl Y64.K.eq_1
+adding thmDecl Y64.dist_symm
+adding thmDecl Y64.K_symm
+adding thmDecl Y64.K_transform
+adding thmDecl Y64.K_same
+adding thmDecl Y64.K_diag
+adding thmDecl Y64.K_block
+adding thmDecl _private.Y64.Harmonic.0.Y64.coeff_total
+adding thmDecl Y64.parseval
+adding thmDecl Y64.K_square
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_29: lean4lean took 4650
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_19
+adding defnDecl Y64.W
+adding defnDecl Y64.slice
+adding thmDecl Y64.add._proof_1
+adding defnDecl Y64.add
+adding defnDecl Y64.lin
+adding defnDecl Y64.diff
+adding defnDecl Y64.pop8
+adding defnDecl Y64.weight
+adding defnDecl Y64.dist
+adding inductDecl [Y64.Valid]
+adding thmDecl Y64.Valid.origin
+adding thmDecl Y64.Certificate.quadratic._proof_1
+adding thmDecl Y64.add_assoc
+adding defnDecl Y64.«term_⊞_»
+adding thmDecl Y64.Certificate.row._proof_1
+adding defnDecl Y64.Certificate.row
+adding defnDecl Y64.Certificate.quadratic
+adding defnDecl Y64.Certificate.coeff
+adding thmDecl Y64.Certificate.slope._proof_1
+adding defnDecl Y64.Certificate.slope
+adding defnDecl Y64.Certificate.predicted
+adding thmDecl Y64.color._proof_1
+adding defnDecl Y64.«_aux_Y64_Core___macroRules_Y64_term_⊞__1»
+adding defnDecl Y64._aux_Y64_Core___unexpand_Y64_add_1
+adding defnDecl Y64.Label
+adding defnDecl Y64.Point
+adding defnDecl Y64.color
+adding thmDecl Y64.Valid.cross
+adding thmDecl Y64.add_self
+adding thmDecl Y64.add_zero
+adding thmDecl Y64.add_cancel'
+adding defnDecl Y64.Valid.recOn
+adding thmDecl Y64.add_comm
+adding thmDecl Y64.zero_add
+adding defnDecl Y64.Coloring
+adding defnDecl Y64.first
+adding defnDecl Y64.Certificate.neg
+adding thmDecl Y64.add_cancel
+adding defnDecl Y64.second
+adding thmDecl Y64.add_eq_zero
+adding defnDecl Y64.Valid.mk._flat_ctor
+adding defnDecl Y64.Valid.casesOn
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_19: lean4lean took 4377
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_13
+adding defnDecl Y64.dot
+adding thmDecl Y64.dot.eq_1
+adding thmDecl Y64.dot_comm._proof_1_1
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_13: lean4lean took 3791
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_25
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_25: lean4lean took 3945
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_22
+Y64.Signs:thmDecl Y64.dot_comm._proof_1_1: lean4lean took 6258
+adding thmDecl Y64.dot_comm
+adding thmDecl Y64.dot_zero
+adding defnDecl Y64.sign
+adding defnDecl Y64.chi
+adding thmDecl Y64.chi_zero
+adding defnDecl _private.Y64.Signs.0.Y64.bits.match_1
+adding defnDecl _private.Y64.Signs.0.Y64.bits
+adding defnDecl _private.Y64.Signs.0.Y64.bits._sunfold
+adding thmDecl Y64.lin_add._proof_1_1
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_22: lean4lean took 4494
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_1
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_14
+Y64.Signs:thmDecl Y64.lin_add._proof_1_1: lean4lean took 4297
+adding thmDecl Y64.lin_add
+adding thmDecl Y64.dot_add
+adding thmDecl Y64.dot_add_right
+adding thmDecl _private.Y64.Signs.0.Y64.byte_certificate._proof_1_1
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_14: lean4lean took 3559
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_7
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_7: lean4lean took 4768
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_2
+Y64.Signs:thmDecl _private.Y64.Signs.0.Y64.byte_certificate._proof_1_1: lean4lean took 7080
+adding thmDecl Y64.sign_xor
+adding thmDecl Y64.chi.eq_1
+adding thmDecl Y64.chi_add
+adding thmDecl _private.Y64.Signs.0.Y64.bits.eq_1
+adding defnDecl Y64.word
+adding thmDecl Y64.instCommutativeBoolXor_y64
+adding thmDecl Y64.word_diff
+adding thmDecl Y64.sign.eq_1
+adding thmDecl Y64.sign_sq
+adding thmDecl Y64.chi_sq
+adding thmDecl _private.Y64.Signs.0.Y64.bits.match_1.eq_1
+adding defnDecl _private.Y64.Signs.0.Y64.bits.match_1.splitter
+adding defnDecl Y64.hamming
+adding thmDecl Y64.hamming.eq_1
+adding thmDecl _private.Y64.Signs.0.Y64.byte_certificate
+adding thmDecl _private.Y64.Signs.0.Y64.bits.eq_2
+adding thmDecl _private.Y64.Signs.0.Y64.bits_sum
+adding thmDecl _private.Y64.Signs.0.Y64.pop8_sum
+adding thmDecl _private.Y64.Signs.0.Y64.byte_shift
+adding thmDecl Y64.weight.eq_1
+adding thmDecl Y64.weight_sum
+adding thmDecl Y64.sign_sum
+adding thmDecl Y64.chi_comm
+adding thmDecl Y64.orthogonal._simp_1_1
+adding thmDecl _private.Y64.Signs.0.Y64.bits.match_1.eq_2
+adding thmDecl Y64.word.eq_1
+adding thmDecl Y64.lin_weight._proof_1_1
+adding thmDecl Y64.lin_weight
+adding thmDecl Y64.chi_sum
+adding thmDecl Y64.orthogonal._simp_1_2
+adding thmDecl Y64.orthogonal
+adding thmDecl Y64.size
+adding thmDecl Y64.hamming_eq
+adding thmDecl Y64.zero_chi
+adding thmDecl Y64.dist.eq_1
+adding thmDecl Y64.diff.eq_1
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_2: lean4lean took 3620
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_33
+adding inductDecl [Y64.Form]
+adding defnDecl Y64.Form.d
+adding defnDecl Y64.Form.j
+adding defnDecl Y64.Form.e
+adding defnDecl Y64.Form.k
+adding defnDecl Y64.Form.eval
+adding defnDecl Y64.Form.entry
+adding thmDecl Y64.Form.entry.eq_1
+adding defnDecl Y64.Form.casesOn
+adding defnDecl Y64.Form.noConfusionType
+adding defnDecl Y64.Form.noConfusion
+adding defnDecl Y64.Form.mk.noConfusion
+adding thmDecl Y64.Form.mk.injEq
+adding thmDecl Y64.intersections._proof_1_1
+adding thmDecl Y64.Form.action._simp_1_3
+adding thmDecl _private.Y64.Intersections.0.Y64.E_action
+adding thmDecl _private.Y64.Intersections.0.Y64.D_action
+adding thmDecl Y64.Form.action
+adding thmDecl Y64.K_row
+adding thmDecl Y64.Form.symm
+adding thmDecl Y64.Form.signed
+adding defnDecl Y64.productEntry
+adding thmDecl Y64.Form.total
+adding thmDecl Y64.Form.block._simp_1_4
+adding thmDecl Y64.Form.block._simp_1_1
+adding thmDecl Y64.Form.block
+adding thmDecl Y64.Form.product
+adding defnDecl Y64.Form._sizeOf_1
+adding defnDecl Y64.Form._sizeOf_inst
+adding thmDecl Y64.Form.mk.sizeOf_spec
+adding defnDecl Y64.adj.match_1
+adding defnDecl Y64.adj
+adding thmDecl Y64.adj_values._proof_1_1
+adding thmDecl Y64.adj_values
+adding defnDecl Y64.Form.ctorIdx
+adding thmDecl Y64.scheme._proof_1_1
+adding thmDecl Y64.adj_entry
+adding thmDecl Y64.product_values._proof_1_1
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_33: lean4lean took 4115
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_15
+Y64.Intersections:thmDecl Y64.product_values._proof_1_1: lean4lean took 1975
+adding thmDecl Y64.product_values
+adding thmDecl Y64.intersections
+adding thmDecl Y64.scheme
+adding defnDecl Y64.Form.mk._flat_ctor
+adding thmDecl Y64.Form.eval.eq_1
+adding thmDecl Y64.Form.mk.inj
+adding defnDecl Y64.Form.recOn
+adding thmDecl Y64.productEntry.eq_1
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_15: lean4lean took 4223
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_26
+adding defnDecl Y64.row4.match_1
+adding defnDecl Y64.row4
+adding defnDecl Y64.table.match_1
+adding defnDecl Y64.D
+adding defnDecl Y64.count
+adding inductDecl [Y64.SymmetricScheme]
+adding defnDecl Y64.SymmetricScheme.recOn
+adding defnDecl Y64.SymmetricScheme.casesOn
+adding defnDecl Y64.kval
+adding thmDecl Y64.kval.eq_1
+adding thmDecl Y64.row4.eq_1
+adding defnDecl Y64.E
+adding thmDecl Y64.diagonal._simp_1_2
+adding thmDecl Y64.diagonal
+adding thmDecl Y64.E_entry._simp_1_3
+adding thmDecl Y64.same_fibre
+adding thmDecl Y64.D_entry._simp_1_3
+adding thmDecl Y64.hamming_color._proof_1_5
+adding thmDecl Y64.hamming_color._proof_1_4
+adding thmDecl Y64.hamming_color._proof_1_3
+adding thmDecl Y64.K_entry
+adding thmDecl Y64.hamming_color
+adding thmDecl Y64.color.eq_1
+adding thmDecl Y64.word_injective
+adding thmDecl Y64.ival._proof_1
+adding defnDecl Y64.dval
+adding thmDecl Y64.D_entry
+adding thmDecl Y64.symmetric
+adding thmDecl Y64.SymmetricScheme.nonempty
+adding thmDecl Y64.SymmetricScheme.diagonal
+adding defnDecl Y64.Isomorphic
+adding thmDecl Y64.E.eq_1
+adding thmDecl Y64.SymmetricScheme.partition
+adding defnDecl Y64.ival
+adding thmDecl Y64.E_entry
+adding defnDecl Y64.table
+adding thmDecl Y64.D.eq_1
+adding thmDecl Y64.ival.eq_1
+adding defnDecl Y64.SymmetricScheme.mk._flat_ctor
+adding thmDecl Y64.SymmetricScheme.intersection
+adding thmDecl Y64.dval.eq_1
+adding thmDecl Y64.SymmetricScheme.symmetric
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_26: lean4lean took 2884
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_11
+adding defnDecl Y64.scaledPaper.match_1
+adding defnDecl Y64.scaledPaper
+adding thmDecl Y64.paper_entries._proof_1_1
+Y64.Parameters:thmDecl Y64.paper_entries._proof_1_1: lean4lean took 1092
+adding thmDecl Y64.distinct_valencies._proof_1_1
+adding thmDecl Y64.distinct_valencies
+adding thmDecl Y64.paper_entries
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_11: lean4lean took 2866
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_4
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_4: lean4lean took 4908
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_16
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_16: lean4lean took 3359
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_3
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA._proof_1_3: lean4lean took 3400
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allA
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.scan.eq_2
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.scan_elim
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.test_elim
+adding thmDecl Y64.Certificate.predicted_distance
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_22
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_22: lean4lean took 1562
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_16
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_16: lean4lean took 1317
+adding thmDecl Y64.Certificate.Raw.pred_eq
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_5
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_28
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_28: lean4lean took 1296
+adding defnDecl _private.Y64.Reflection.0.Y64.Certificate.scan.match_1.splitter
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_2
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_2: lean4lean took 1415
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_13
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_13: lean4lean took 1389
+adding thmDecl Y64.Certificate.validA._proof_1_1
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_21
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_21: lean4lean took 1348
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_8
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_8: lean4lean took 1082
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.scan.match_1.eq_2
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_11
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_11: lean4lean took 1733
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_9
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_9: lean4lean took 1489
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_18
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_18: lean4lean took 1143
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_30
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_30: lean4lean took 1188
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_7
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_7: lean4lean took 1217
+adding thmDecl Y64.Certificate.validA
+adding defnDecl _private.Y64.Reflection.0.Y64.Certificate.scan._sunfold
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_3
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_3: lean4lean took 1133
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_4
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_4: lean4lean took 1349
+adding thmDecl Y64.Certificate.validB._proof_1_1
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_17
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_17: lean4lean took 1601
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_33
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_33: lean4lean took 1117
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_12
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_12: lean4lean took 1145
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_27
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_27: lean4lean took 1270
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_26
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_26: lean4lean took 1186
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_20
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_20: lean4lean took 1139
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_29
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_29: lean4lean took 1243
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_14
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_14: lean4lean took 1095
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_25
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_25: lean4lean took 1224
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_32
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_32: lean4lean took 1087
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_23
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_23: lean4lean took 1251
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_15
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_15: lean4lean took 1253
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_24
+Y64.Reflection:thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB._proof_1_24: lean4lean took 2518
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.allB
+adding thmDecl Y64.Certificate.validB
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.scan.eq_1
+adding thmDecl _private.Y64.Reflection.0.Y64.Certificate.scan.match_1.eq_1
+replaying Y64.Conclusion
+replaying Y64.Harmonic
+replaying Y64.Core
+replaying Y64.Signs
+replaying Y64.Intersections
+replaying Y64.Scheme
+replaying Y64.Parameters
+replaying Y64
+checked 444 declarations
+PASS: requested Lean4Lean replay completed.
